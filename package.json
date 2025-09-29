@@ -14,6 +14,9 @@
     "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
     "prepare": "npm run build",
     "watch": "tsc --watch",
+    "test": "node tests/test_suite.js",
+    "test:basic": "node tests/basic_test.js",
+    "test:enhanced": "node tests/test_enhanced_features.js",
     "inspector": "npx @modelcontextprotocol/inspector build/index.js"
   },
   "dependencies": {
